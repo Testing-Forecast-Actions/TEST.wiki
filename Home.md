@@ -7,7 +7,7 @@ Annos undeviginti natus exercitum privato consilio et privata impensa comparavi,
 
 Test insert video.
  
-[![GLEAMviz invasion tree](https://www.gleamviz.org/images/F5.15.png)](https://www.youtube.com/watch?v=YAf1aXCvvdU "GLEAMviz old sphere viz")
+[![GLEAMviz invasion tree](https://ecdc-rfh.isi.it/assets/gvsphere.png)](https://www.youtube.com/watch?v=YAf1aXCvvdU "GLEAMviz old sphere viz")
 
 
 
